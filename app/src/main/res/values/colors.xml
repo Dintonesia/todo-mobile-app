@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base -->
+    <color name="background">#F6F7FB</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- Accent -->
+    <color name="accent">#5C6BC0</color>
+    <color name="accent_dark">#3949AB</color>
+    <color name="accent_light">#E8EAF6</color>
+
+    <!-- Text -->
+    <color name="text_primary">#1A1D2E</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="text_hint">#9CA3AF</color>
+
+    <!-- Status badges -->
+    <color name="status_pending_bg">#FFF3CD</color>
+    <color name="status_pending_text">#856404</color>
+    <color name="status_in_progress_bg">#CCE5FF</color>
+    <color name="status_in_progress_text">#004085</color>
+    <color name="status_done_bg">#D4EDDA</color>
+    <color name="status_done_text">#155724</color>
+
+    <!-- System -->
+    <color name="error">#EF4444</color>
+    <color name="primaryColor">#5C6BC0</color>
+    <color name="primaryDarkColor">#3949AB</color>
+    <color name="statusBarColor">#F6F7FB</color>
+</resources>
